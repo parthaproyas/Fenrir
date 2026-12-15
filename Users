@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "name": "TEST",
+      "pin": "1234"
+    },
+    {
+      "id": "user_002",
+      "name": "TEST2",
+      "pin": "5678"
+    },
+    {
+      "id": "user_003",
+      "name": "DEFAULT",
+      "pin": "0000"
+    }
+  ]
+}
